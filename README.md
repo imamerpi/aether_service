@@ -1,2 +1,2 @@
-# aether_sservice
+# aether_service
 Aether Mobile Service
