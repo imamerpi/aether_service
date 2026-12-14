@@ -1,18 +1,18 @@
 {
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.1",
   "min_version": "1.0.0",
   "force_update": false,
   "check_interval_hours": 6,
-  "apk_url": "https://github.com/imamerpi/aether_service/releases/download/v1.0.0/app-release.apk",
+  "apk_url": "https://github.com/imamerpi/aether_service/releases/download/v1.0.1/app-release.apk",
   "adm4_index_url": "https://raw.githubusercontent.com/imamerpi/aether_service/main/latest/adm4_id.tsv.gz",
   "servers": [
     "https://cuaca.gione.my.id"
   ],
   "changelog": [
-    "Rilis awal Aether v1.0.0",
-    "Smart Weather Fusion 3 Sumber (BMKG + Open-Meteo + OpenWeatherMap)",
-    "Peta Seismik Interaktif dengan gelombang gempa & skala MMI",
-    "Radar Hujan HD dengan animasi 4 frame & Fullscreen",
-    "Android Home Screen Widget (Dark & Light) + Auto-Refresh"
+    "Widget Android responsif 2x2 & 4x2 (Dark & Light) + pratinjau widget",
+    "Timeline pemutar radar hujan interaktif dengan scrubber & indikator LIVE",
+    "Panduan Skala MMI & potensi tsunami BMKG di halaman Gempa",
+    "Peta seismik lebih bersih tanpa garis jarak lintas pulau",
+    "Penyempurnaan tampilan mode rilis"
   ]
 }
