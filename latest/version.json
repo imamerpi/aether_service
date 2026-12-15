@@ -6,7 +6,8 @@
   "apk_url": "https://github.com/imamerpi/aether_service/releases/download/v1.0.1/app-release.apk",
   "adm4_index_url": "https://raw.githubusercontent.com/imamerpi/aether_service/main/latest/adm4_id.tsv.gz",
   "servers": [
-    "https://cuaca.gione.my.id"
+    "https://cuaca.gione.my.id",
+    "https://cuaca.levelin.my.id"
   ],
   "changelog": [
     "Widget Android responsif 2x2 & 4x2 (Dark & Light) + pratinjau widget",
